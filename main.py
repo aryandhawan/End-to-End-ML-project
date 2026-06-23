@@ -1,7 +1,7 @@
 from dataScienceproject import logger
 from dataScienceproject.pipeline.data_ingestion import DataIngestionTrainingPipeline
 from dataScienceproject.pipeline.data_validation import DataValidationTrainingPipeline
-
+from dataScienceproject.pipeline.data_transformation import DataTransformationTrainingPipeline
 STAGE_NAME = "Data Ingestion stage"
 
 if __name__ == "__main__":
@@ -21,4 +21,14 @@ try:
     obj.initiate_data_validation()
 
 except Exception as e:
+    raise e
+
+STAGE_NAME="Data transformation stage"
+
+try:
+    obj=DataTransformationTrainingPipeline()
+    obj.initiate_data_transformation()
+    logger.info(f"{'>>'*20} {STAGE_NAME} completed {'<<'*20}")
+except Exception as e:
+    logger.exception(e)
     raise e
