@@ -13,8 +13,8 @@ logging.basicConfig(
     format=logging_str,
 
     handlers=[
-        logging.FileHandler(log_filepath),
-        logging.StreamHandler(sys.stdout)
+        logging.FileHandler(log_filepath), # used for storing the logs
+        logging.StreamHandler(sys.stdout) # used for showing the logs in the terminal
 ]
 )
 

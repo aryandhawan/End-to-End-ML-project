@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: dataScienceProject
+Version: 0.0.1
+Summary: A small Python package for the data science project
+Author: Your Name
+License-File: LICENSE
+Dynamic: author
+Dynamic: license-file
+Dynamic: summary
