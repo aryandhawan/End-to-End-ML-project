@@ -7,6 +7,7 @@ import os
 from dataScienceproject import logger
 from dataScienceproject.utils.common import read_yaml, create_directories, get_size
 from dataScienceproject.entity.config_entity import DataIngestionConfig
+from dataScienceproject.entity.config_entity import DataValidationConfig
 
 class ConfigurationManager:
     def __init__(
@@ -34,3 +35,17 @@ class ConfigurationManager:
         )
 
         return data_ingestion_config
+
+    def get_data_validation_config(self) -> DataValidationConfig:
+        config = self.config.data_validation
+
+        create_directories([config.root_dir])
+
+        data_validation_config = DataValidationConfig(
+            root_dir=config.root_dir,
+            unzip_data_dir=config.unzip_data_dir,
+            STATUS_FILE=config.STATUS_FILE,
+            all_schema=self.schema
+        )
+
+        return data_validation_config
