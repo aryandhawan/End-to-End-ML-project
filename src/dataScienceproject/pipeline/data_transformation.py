@@ -23,4 +23,3 @@ class DataTransformationTrainingPipeline:
                     raise Exception("your data Schema is not validated please validate your data schema first")
         except Exception as e:
             raise e
-        
