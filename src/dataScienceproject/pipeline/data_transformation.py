@@ -1,3 +1,4 @@
+from pathlib import Path
 from dataScienceproject.entity.config_entity import *
 from dataScienceproject.config.configuration import ConfigurationManager
 from dataScienceproject.components.data_transformation import DataTransformation
