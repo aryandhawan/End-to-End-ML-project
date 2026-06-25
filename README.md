@@ -5,7 +5,7 @@
 1.Data Ingestion
 2.Data transformation
 3.Model Trainer
-4.Model evaluation
+4.Model evaluation --> MLFLOW and Dagshub 
 
 ## Workflows
 
