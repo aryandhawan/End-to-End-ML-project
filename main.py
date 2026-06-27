@@ -9,7 +9,6 @@ from dataScienceproject.pipeline.model_trainer import ModelTrainerTrainingPipeli
 from dataScienceproject.pipeline.model_evaluation import ModelEvaluationPipeline
 
 if __name__ == "__main__":
-    STAGE_NAME = "Data Ingestion stage"
     try:
         obj = DataIngestionTrainingPipeline()
         obj.initiate_data_ingestion()
