@@ -8,6 +8,8 @@ from dataScienceproject.pipeline.data_transformation import DataTransformationTr
 from dataScienceproject.pipeline.model_trainer import ModelTrainerTrainingPipeline
 from dataScienceproject.pipeline.model_evaluation import ModelEvaluationPipeline
 
+STAGE_NAME = "Data Ingestion stage"
+
 if __name__ == "__main__":
     try:
         obj = DataIngestionTrainingPipeline()
